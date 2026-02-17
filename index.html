@@ -1,0 +1,1948 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Home|Tapion</title>
+    <!-- CSS -->
+<link rel="stylesheet" href="css/style.css">
+
+<!-- JS -->
+<script src="js/main.js"></script>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+           
+            background-color:#d7d1f3;
+            color: #1a1a1a;
+            overflow-x: hidden;
+        }
+        
+        .navbar{
+            background-color:#f5f4f8;
+            height: 70px;
+            /* box-shadow: 0 2px 10px rgba(0,0,0,0.1); */
+            font-size: 18px !important;
+        }
+        .nav-link {
+            font-weight: 500;
+            
+
+        }
+        .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px; /* spacing between menu items */
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #f2e3e3;
+  font-size: 18px;
+}
+
+
+
+
+
+
+
+        img{
+            
+            width: 125px;
+         }
+
+        /* Hero Section */
+        .hero-section {
+    /* background-color: #d7d1f3; */
+    background-image: url('images/data-removebg-preview.png');
+    border-radius: 20px;  
+    padding-bottom: 60px; 
+}
+.bg-hero{
+    background-image: url("images/data-removebg-preview.png");
+    background-attachment: fixed;
+}
+
+        .hero-title {
+            font-size: 80px;
+            font-weight: 650;
+            text-align: center;
+            margin-top:190px;
+            /* background-color: #EDE9FE; */
+        }
+
+        .hero-subtitle {
+            max-width: 750px;
+            margin: 20px auto;
+            text-align: center;
+            font-size: 18px;
+            color: #555;
+            margin-top: 30px;
+        }
+
+        /* Gradient Button */
+        .gradient-btn {
+            display: inline-block;
+            background: linear-gradient(90deg, #7c3aed, #9333ea);
+            padding: 14px 35px;
+            border-radius: 50px;
+            color: white;
+            font-weight: 600;
+            font-size: 18px;
+            text-decoration: none;
+            transition: .3s ease;
+            box-shadow: 0px 6px 15px rgba(124, 58, 237, 0.3);
+        }
+
+        .gradient-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0px 10px 20px rgba(124, 58, 237, 0.5);
+        }
+
+        /* Trusted Brand Section */
+        .brand-section {
+            background: #7c3aed;
+            padding: 50px 0;
+            margin-top: 200px;
+            box-shadow: 0 10px 30px rgba(124, 58, 237, 0.2);
+            text-align: center;
+
+        }
+
+        .brand-section h5 {
+            color: white;
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+
+        .brand-logo {
+            height: 30px;
+            margin: 20px;
+            opacity: 0.9;
+            transition: 0.3s ease;
+            width:60px ;
+        }
+
+        .brand-logo:hover {
+            opacity: 1;
+            transform: scale(1.1);
+        }
+        .section-title {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.section-subtitle {
+    color: #555;
+    margin-top: 10px;
+}
+
+/* Work Cards */
+.work-card {
+    background:rgb(253, 253, 253);
+    border-radius: 15px;
+    padding: 30px 20px;
+    margin: 15px 0;
+    transition: .3s ease;
+}
+
+.work-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(124, 58, 237, 0.15);
+}
+
+.icon-box {
+    font-size: 50px;
+    background: white;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #7c3aed;
+    margin-bottom: 15px;
+}
+.h5{
+    font-weight: 600;
+}
+/* Demo Button */
+.demo-btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #7c3aed, #9333ea);
+    padding: 12px 40px;
+    border-radius: 30px;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(124, 58, 237, 0.4);
+    transition: .3s ease;
+}
+
+.demo-btn:hover {
+    transform: translateY(-3px);
+}
+
+/* Feature Cards */
+.feature-card {
+    background: #7c3aed;
+    border-radius: 15px;
+    padding: 30px 20px;
+    margin: 15px 0;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: .3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+.section-title {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.section-subtitle {
+    color: #555;
+    margin-top: 10px;
+}
+
+/* Pricing Card */
+.price-card {
+    background: #ffffff;
+    padding: 30px;
+    margin-bottom: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    transition: .3s ease;
+    position: relative;
+}
+
+.price-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Popular Plan Highlight */
+.popular-card {
+    border: 2px solid #7c3aed;
+}
+
+.popular-badge {
+    position: absolute;
+    top: -12px;
+    right: 20px;
+    background: #7c3aed;
+    color: white;
+    padding: 5px 15px;
+    font-size: 12px;
+    border-radius: 15px;
+    font-weight: 600;
+}
+
+.plan-title {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.price {
+    font-size: 40px;
+    font-weight: 800;
+    color: #7c3aed;
+}
+
+.price span {
+    font-size: 16px;
+    color: #555;
+}
+
+.billing-note {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.feature-list {
+    list-style: none;
+    text-align: left;
+    padding-left: 0;
+    margin-bottom: 20px;
+}
+
+.feature-list li {
+    font-size: 15px;
+    padding: 4px 0;
+}
+
+.feature-list li::before {
+    font-weight: bold;
+}
+
+.add-title {
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+/* Button */
+.price-btn {
+    display: block;
+    background: #7c3aed;
+    color: white;
+    padding: 12px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: .3s;
+}
+
+.price-btn:hover {
+    background: #5b21b6;
+}
+.feature-scroll {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding-bottom: 10px;
+    scroll-behavior: smooth;
+}
+
+.feature-scroll::-webkit-scrollbar {
+    height: 8px;
+}
+
+.feature-scroll::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 10px;
+}
+.feature-scroll::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.feature-card {
+    min-width: 260px; /* Card size for horizontal scroll */
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+        body {
+            background: #f5f5f5;
+        }
+
+        .card-slider {
+            width: 100%;
+            overflow: hidden;
+            padding: 40px 0;
+        }
+
+        /* Slider track */
+        .slider-track {
+            display: flex;
+            gap: 40px;
+            animation: scroll 25s linear infinite;
+        }
+
+        /* Each card */
+        .theme-card-container {
+            /* background-color: ; */
+            margin-top: 100px;
+        }
+        .theme-card {
+            width: 280px;
+            height: 520px;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0px 8px 25px rgba(0,0,0,0.15);
+            background: #fff;
+        }
+
+        .theme-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Auto-scroll animation */
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Duplicate track for seamless loop */
+        .slider-wrapper {
+            display: flex;
+            gap: 40px;
+        }
+        /* Auto Scrolling Feature Slider */
+.feature-auto-slider {
+    width: 100%;
+    overflow: hidden;
+    padding: 30px 0;
+}
+
+.feature-track {
+    display: flex;
+    gap: 25px;
+    animation: featureScroll 35s linear infinite;
+}
+
+.feature-box {
+    min-width: 260px;
+    background: #d7d1f3;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+@keyframes featureScroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+
+ /* Section Style */
+.trusted-brands {
+    background: linear-gradient(90deg, #4b0082, #6a0dad);
+    padding: 60px 20px;
+    text-align: center;
+    color: white;
+    margin-top: 200px;
+}
+
+.trusted-brands h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+/* Slider Wrapper */
+.logo-slider {
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+}
+
+/* Track that moves */
+.slide-track {
+    display: flex;
+    width: calc(200px * 16); /* 16 logos (8 original + 8 duplicates) */
+    animation: scroll 22s linear infinite;
+}
+
+/* Logo Size */
+.brand-logo {
+    width: 40px;
+    height: 40px;
+    margin: 0 40px;
+    object-fit: contain;
+    filter: brightness(1) drop-shadow(0px 3px 6px rgba(0,0,0,0.2));
+}
+
+/* Keyframes */
+@keyframes featureScroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-80%); }
+}
+
+/* Pricing Section Styling */
+.price-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    height: 100%;                    
+    display: flex;
+    flex-direction: column;
+}
+
+/* Title */
+.plan-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* Price */
+.price {
+    font-size: 36px;
+    font-weight: 700;
+    color: #6a0dad;
+    margin-bottom: 5px;
+}
+
+.price span {
+    font-size: 16px;
+    color: #555;
+}
+
+.billing-note {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+/* Features */
+.features-section{
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: white;
+}
+.feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+    text-align: left;
+}
+
+.feature-list li {
+    font-size: 14px;
+    padding: 6px 0;
+    color: #444;
+}
+
+/* Additional Title */
+.add-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 15px 0 10px;
+    color: #6a0dad;
+}
+
+/* Button */
+.price-btn {
+    margin-top: auto;               /* 👈 Pushes button to bottom of box */
+    display: inline-block;
+     background: linear-gradient(90deg, #9b5cf6, #7a2ef7);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.price-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(106, 13, 173, 0.3);
+}
+
+/* Popular Plan */
+.popular-card {
+    border: 2px solid #8a2be2;
+    transform: scale(1.03);
+}
+
+.popular-badge {
+    background: #8a2be2;
+    color: white;
+    font-size: 14px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+.service-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    height: 100%;                     /* makes all cards equal height */
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s ease-in-out;
+    border: 1px solid #eee;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+.title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #070707; /* purple */
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 40px;
+    font-weight: 800;
+    color: #5b00d4;
+    margin-bottom: 15px;
+}
+
+.price span {
+    font-size: 18px;
+    color: #555;
+}
+
+.description {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 30px;
+    flex-grow: 1;                    /* pushes button to bottom */
+}
+
+/* Button */
+.service-btn {
+    display: block;
+    background: linear-gradient(90deg, #9b5cf6, #7a2ef7);
+    text-align: center;
+    padding: 14px 0;
+    border-radius: 30px;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease-in-out;
+}
+
+.service-btn:hover {
+    box-shadow: 0 6px 20px rgba(106, 10, 214, 0.4);
+    transform: translateY(-3px);
+}
+/* Section background + spacing */
+.theme-section {
+    background: #ffffff;
+    padding: 60px 0;
+    /* margin-top: 10px; */
+}
+
+/* Slider container */
+.card-slider {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    margin-top: 30px;
+}
+
+/* Track that moves the cards */
+.slider-track {
+    display: flex;
+    width: calc(300px * 10); /* 10 cards (5 + 5 duplicate) */
+    animation: scroll 25s linear infinite;
+}
+
+/* Each wrapper contains 5 cards */
+.slider-wrapper {
+    display: flex;
+}
+
+/* Card design */
+.theme-card {
+    min-width: 260px;
+    height: 400
+}
+.icon-box {
+    font-size: 35px;
+    color: #6a00ff;
+    margin-bottom: 15px;
+}
+.footer-section {
+    /* background: linear-gradient(to right, #3b0b8a, #5315b8, #5817bf);
+     */
+     background-color: #d7d1f3;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #171414;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #201e1e;
+}
+
+.social-icons a {
+    display: inline-block;
+    margin-right: 15px;
+    font-size: 22px;
+    color: #2d2a2a;
+    transition: 0.3s;
+} 
+
+.social-icons a:hover {
+    color: #ffd700;
+}
+
+hr {
+    border-color: rgba(16, 16, 16, 0.3);
+}
+.brands-section {
+    /* background: linear-gradient(to right, #3b0b8a, #5315b8, #5817bf);
+     */
+    background-color: #7c3aed;    
+    overflow: hidden;
+    margin-top: -14px;
+    height: 200px;
+}
+
+.brand-slider {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.slide-track {
+    display: flex;
+    width: calc(200px * 14); /* 7 logos × repeat 2 */
+    animation: scroll 25s linear infinite;
+}
+
+.slide {
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+}
+
+.slide img {
+    width: 48px;
+    height: auto;
+    filter: brightness(1);
+    transition: 0.3s;
+}
+
+.slide img:hover {
+    transform: scale(1.15);
+    filter: brightness(1.2);
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(calc(-200px * 7)); 
+    }
+}
+.footer-section {
+    background-color: #D7D1F3 !important;
+    color: #000;
+}
+
+.footer-links a {
+    color: #333;
+}
+
+.footer-links a:hover {
+    color: #000;
+}
+
+hr {
+    border-color: rgba(0,0,0,0.3);
+}
+
+.social-icons a {
+    color: #000;
+}
+
+.social-icons a:hover {
+    color: #555;
+}
+section-title {
+    color: #121111;
+    font-size: x-large;
+}
+.hero-section {
+  background: #dfd6fa;
+  padding: 90px 0;
+  height:  800px;
+}
+
+.hero-title {
+  font-size: 60px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #161616;
+  margin-top: 200px;
+  text-align: center;
+}
+
+.hero-desc {
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 18px;
+  color: #131111;
+  line-height: 1.6;
+}
+
+.create-btn {
+  background: linear-gradient(90deg, #9b5cf6, #7a2ef7);
+  color: #fff;
+  padding: 12px 35px;
+  border: none;
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: 600;
+  box-shadow: 0px 10px 25px rgba(123, 54, 255, 0.4);
+  transition: 0.3s ease;
+}
+
+.create-btn:hover {
+  opacity: 0.9;
+}
+.work-section .icon-box {
+    font-size: 40px;
+    width: 60px;
+    height: 60px;
+}
+.works-section {
+    background: #e7ddfa;
+    padding: 80px 0;
+}
+
+.section-title {
+    font-size: 48px;
+    font-weight: 800;
+    color: #1d1d1d;
+}
+
+.section-subtitle {
+    font-size: 18px;
+    color: #505050;
+}
+
+.work-card {
+    margin-top: 40px;
+    padding: 10px;
+}
+
+.icon-box {
+    width: 60px;
+    height: 60px;
+    background: #fff;
+    border-radius: 50%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+}
+
+
+
+.work-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 10px;
+    color: #1d1d1d;
+}
+
+.work-card p {
+    font-size: 15px;
+    color: #555;
+    margin-top: 8px;
+}
+
+.demo-btn {
+    background: linear-gradient(90deg, #9b5cf6, #7a2ef7);
+    color: #fff;
+    padding: 12px 45px;
+    border-radius: 50px;
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    box-shadow: 0px 8px 22px rgba(123, 54, 255, 0.5);
+    cursor: pointer;
+    transition: .3s;
+}
+
+.demo-btn:hover {
+    opacity: .9;
+}
+.slide {
+    width: 120px;          /* reduced from 200px */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;         /* reduced from 25px */
+}
+
+.slide-track {
+    display: flex;
+    width: calc(120px * 14);   /* update width accordingly */
+    animation: scroll 22s linear infinite;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(calc(-50px * 7));
+    }
+}
+html {
+    scroll-behavior: smooth;
+}
+ .theme-section {
+      padding: 60px 0;
+      text-align: center;
+      background: #f9f9f9;
+      position: relative;
+    }
+
+    .theme-section h2 {
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .theme-section p {
+      font-size: 1rem;
+      color: #555;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* Swiper Styling */
+    .swiper-container {
+  padding-top: 30px;
+  padding-bottom: 50px;
+  width: 70%;
+  margin: auto;
+  overflow: visible;
+  mask-image: linear-gradient(90deg, transparent 0%, black 10%, black 90%, transparent 100%);
+}
+
+.swiper-slide {
+  width: 200px;  
+  height: 450px; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 500px;
+  height: 500px;
+  border-radius: 18px;
+  object-fit: cover;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+
+.swiper-slide img:hover {
+  transform: scale(1.05);
+}
+
+
+/* ⭐ FIXED IPHONE FRAME IN CENTER ⭐ */
+.iphone-frame {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 270px; 
+  z-index: 10;
+  pointer-events: none;
+}
+
+.iphone-frame img {
+  width: 270px; 
+  height: 520px; 
+  margin-top: 122px;
+}
+.bg-hero {
+  background-image: url('images/d'); /* change your path */
+  background-size: cover;       /* full coverage */
+  background-position: center;  /* centered */
+  background-repeat: no-repeat; /* no repeat */
+  padding: 80px 0;              /* adjust height */
+}
+ .correct {
+            color: #28a745;
+            font-weight: 600;
+        }
+        /* ICON COLORING */
+.feature-list li {
+    list-style: none;
+    padding-left: 28px;
+    position: relative;
+    margin-bottom: 8px;
+    color: #000; /* text stays black */
+}
+
+/* ✔ Correct icon (Green) */
+.feature-list li.correct::before {
+    content: "✔";
+    color: green;
+    font-weight: bold;
+    position: absolute;
+    left: 12px;
+    top: 7px;
+}
+
+/* ✖ Wrong icon (Red) */
+.feature-list li.wrong::before {
+    content: "✖";
+    color: red;
+    font-weight: bold;
+    position: absolute;
+    left: 12px;
+    top: 7px;
+    
+}
+img {
+    width: 66px;
+}
+.hero-section {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-dark);
+    overflow: hidden;
+    color: white;
+}
+
+/* CREATING THE "IMAGE" BACKGROUND WITH CSS MESH */
+.background-visuals {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    background: linear-gradient(90deg, #bc8efc, #7d728e);
+    background-image: image("");
+}
+
+/* Mesh Gradient Effect */
+.mesh-gradient {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    
+    filter: blur(40px);
+    opacity: 0.8;
+}
+
+/* Subtle Digital Grid Overlay */
+.grid-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 50px 50px;
+    mask-image: radial-gradient(ellipse at center, black, transparent 80%);
+}
+
+/* Animated Blobs for "Life" */
+.hero-bg-shapes .blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    z-index: 2;
+    animation: move 20s infinite alternate;
+}
+
+.blob-1 {
+    width: 400px;
+    height: 400px;
+    /* background: #24003a; */
+    top: -100px;
+    left: -100px;
+    opacity: 0.5;
+}
+
+.blob-2 {
+    width: 500px;
+    height: 500px;
+    /* background: #7c3aed; */
+    bottom: -150px;
+    right: -100px;
+    opacity: 0.3;
+    animation-delay: -5s;
+}
+
+@keyframes move {
+    from { transform: translate(0, 0) scale(1); }
+    to { transform: translate(100px, 100px) scale(1.2); }
+}
+
+/* Glassmorphism Floating Cards */
+.glass-card-decor {
+    position: absolute;
+    width: 220px;
+    height: 140px;
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    z-index: 3;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.card-left {
+    top: 20%;
+    left: 8%;
+    transform: rotate(-15deg);
+    animation: float 6s ease-in-out infinite;
+}
+
+.card-right {
+    bottom: 20%;
+    right: 8%;
+    transform: rotate(15deg);
+    animation: float 6s ease-in-out infinite reverse;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) rotate(-15deg); }
+    50% { transform: translateY(-20px) rotate(-10deg); }
+}
+
+/* Text Content */
+.hero-content {
+    position: relative;
+    z-index: 10;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 8vw, 4.5rem);
+    font-weight: 800;
+    letter-spacing: -1px;
+    line-height: 1;
+}
+
+.hero-title span {
+    background: linear-gradient(to right, #a5b4fc, #e879f9);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-desc {
+    color: #f91c1c;
+    max-width: 650px;
+    margin: 20px auto;
+    font-size: 1.2rem;
+}
+
+.create-btn {
+    background: white;
+    color: black;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-weight: 700;
+    border: none;
+    transition: 0.3s;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+.create-btn:hover {
+    transform: scale(1.05);
+    background: #6366f1;
+    color: white;
+}
+.hero-desc {
+    color: #fff;
+    max-width: 650px;
+    margin: 20px auto;
+    font-size: 1.2rem;
+}
+.hero-desc {
+    color: #050506;
+    max-width: 650px;
+    margin: 20px auto;
+    font-size: 1.2rem;
+}
+.glass-card-decor img{
+    background-image: cover;
+}
+.hero-cards {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.glass-card {
+    position: absolute;
+    width: 260px;
+    height: 170px;
+    border-radius: 18px;
+    background-image: url("images/cards1.png");
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,.2);
+}
+
+/* LEFT CARD */
+
+.card-left {
+    top: 120px;
+    left: 80px;
+    transform: rotate(-10deg);
+}
+
+/* RIGHT CARD */
+
+.card-right {
+    bottom: 120px;
+    right: 80px;
+    transform: rotate(12deg);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:768px){
+
+.glass-card{
+    width:180px;
+    height:120px;
+}
+
+.card-left{
+    left:20px;
+    top:80px;
+}
+
+.card-right{
+    right:20px;
+    bottom:80px;
+}
+
+}
+.hero-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--bg-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden; /* Prevents cards from creating scrollbars */
+    color: white;
+    font-family: 'Inter', sans-serif;
+}
+
+/* --- BACKGROUND LAYERS --- */
+
+.background-visuals {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+/* The Animated Mesh Gradient */
+.mesh-gradient {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        radial-gradient(at 10% 10%, rgba(30, 30, 30, 0.5) 0px, transparent 50%),
+        radial-gradient(at 90% 10%, rgba(50, 50, 50, 0.3) 0px, transparent 50%),
+        radial-gradient(at 50% 50%, rgba(20, 20, 20, 0.6) 0px, transparent 80%);
+    filter: blur(80px);
+    animation: meshFlow 15s ease infinite alternate;
+}
+
+/* The Dot Grid Overlay */
+.grid-overlay {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+    background-size: 30px 30px; /* Adjust size of the grid */
+    mask-image: radial-gradient(ellipse at center, black, transparent 80%);
+}
+
+/* --- FLOATING CARDS --- */
+
+.hero-bg-shapes {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+}
+
+.floating-card {
+    position: absolute;
+    opacity: 0.4;
+    filter: blur(2px); /* Makes them look like they are in the background */
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.floating-card img {
+    width: 280px;
+    border-radius: 15px;
+    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+/* Specific Positions & Animations */
+.shape-1 { top: 15%; left: 5%; animation: float 8s ease-in-out infinite; }
+.shape-2 { top: 10%; right: 5%; animation: float 10s ease-in-out infinite reverse; }
+.shape-3 { bottom: 10%; left: 10%; animation: float 12s ease-in-out infinite; opacity: 0.2; }
+
+/* --- CONTENT STYLING --- */
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+    max-width: 800px;
+}
+
+.promo-badge {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    color: #ccc;
+    display: inline-block;
+    margin-bottom: 2rem;
+}
+
+.hero-title {
+    font-size: clamp(3rem, 8vw, 5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    color:white;
+}
+
+.hero-title span {
+    color: #fff;
+    text-shadow: 0 0 30px rgba(255,255,255,0.3);
+}
+
+.hero-desc {
+    font-size: 1.1rem;
+    color: #0e0303;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.create-btn {
+    background: white;
+    color: black;
+    border: none;
+    padding: 16px 40px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.create-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(255,255,255,0.2);
+}
+
+.sub-text {
+    margin-top: 10px;
+    font-size: 0.8rem;
+    color: #666;
+}
+
+/* --- ANIMATIONS --- */
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(2deg); }
+}
+
+@keyframes meshFlow {
+    0% { transform: scale(1) translate(0,0); }
+    100% { transform: scale(1.2) translate(5%, 5%); }
+}
+
+/* For Responsive */
+@media (max-width: 768px) {
+    .floating-card {
+        display: none; /* Hide floating cards on mobile for better readability */
+    }
+}
+
+
+
+
+
+
+</style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+<!-- Navbar -->
+   <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a href="main.html">
+                <img src="images/tapion-png.png" alt="logo" style="width: 170px;">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto me-4">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Features">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Pricing">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="democards.html">Demo</a></li>
+                </ul>
+                <a href="democards.html"><button class="demo-btn text-white">Get Cards</button></a>
+            </div>
+        </div>
+    </nav>
+
+    
+   <!-- Hero Section -->
+
+
+<section id="home" class="hero-section">
+    <!-- 1. Background Visuals (Gradients & Grid) -->
+    <div class="background-visuals">
+        <div class="mesh-gradient"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- 2. Floating Background Cards (Blurred & Drifting) -->
+    <div class="hero-bg-shapes">
+        <div class="floating-card shape-1">
+            <img src="images/cards1.png" alt="">
+        </div>
+        <div class="floating-card shape-2">
+            <img src="images/2.png" alt="">
+        </div>
+        <div class="floating-card shape-3">
+            <!-- You can add more images here to fill the background like the screenshot -->
+            <img src="images/cards1.png" alt="">
+        </div>
+    </div>
+
+    <!-- 3. Foreground Content -->
+    <div class="container text-center hero-content">
+        <div class="badge-container">
+            <span class="promo-badge">Digital Business Card Maker →</span>
+        </div>
+        
+        <h1 class="hero-title">
+            Create your Digital<br>Business Card
+        </h1>
+        
+        <p class="hero-desc">
+            Digital Business Card is a professional <strong>Digital Business Card Maker</strong> designed for entrepreneurs, professionals, and growing brands.
+        </p>
+
+        <div class="btn-container mt-5">
+            <a href="democards.html" class="text-decoration-none">
+                <button class="create-btn">Create Your Card — ₹99/month</button>
+            </a>
+            <p class="sub-text">Billed monthly (inclusive of GST)</p>
+        </div>
+    </div>
+</section>
+
+
+
+
+    <!-- Trusted Brands -->
+   <section class="brands-section py-5">
+    <div class="container">
+        <h2 class="text-white mb-4 text-center">Trusted by Top Brands</h2>
+    </div>
+
+    <div class="brand-slider">
+        <div class="slide-track">
+
+            <!-- Repeat logos twice for infinite scroll -->
+            <div class="slide"><img src="images/jk.png" alt=""></div>
+            <div class="slide"><img src="images/Salem rr.png" alt=""></div>
+            <div class="slide"><img src="images/pn 1.png" alt=""></div>
+            <div class="slide"><img src="images/vasavi.png" alt=""></div>
+            <div class="slide"><img src="images/vijay hos.png" alt=""></div>
+            <div class="slide"><img src="images/aun radha.png" alt=""></div>
+            <div class="slide"><img src="images/slack-png.png" alt=""></div>
+
+            <!-- Repeat again -->
+            <div class="slide"><img src="images/microsoft.webp" alt=""></div>
+            <div class="slide"><img src="images/uber.webp" alt=""></div>
+            <div class="slide"><img src="images/airbnb.webp" alt=""></div>
+            <div class="slide"><img src="images/spotify23.webp" alt=""></div>
+            <div class="slide"><img src="images/microsoft.webp" alt=""></div>
+            <div class="slide"><img src="images/spotify23.webp" alt=""></div>
+            <div class="slide"><img src="images/slack-png.png" alt=""></div>
+
+        </div>
+    </div>
+</section>
+
+
+
+  <section class="theme-section py-5">
+
+    <!-- ⭐ iPhone Frame in Center ⭐ -->
+    <div class="iphone-frame">
+        <img src="images/apple-iphone-16-removebg-preview.png" alt="iPhone Frame">
+    </div>
+
+    <div class="container-fluid text-center position-relative">
+      <h2 class="section-title">Find Your Perfect Theme</h2>
+      <p class="section-subtitle">Your brand deserves a unique identity</p>
+      <div class="iphone-frame">
+        <img src="images/apple-iphone-16-removebg-preview.png" alt="iPhone Frame">
+    </div>
+
+      <!-- Swiper -->
+      <div class="swiper-container mt-5">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide"><img src="images/gym.png" alt="bar"></div>
+          <div class="swiper-slide"><img src="images/lawyer.png" alt="bar"></div>
+          <div class="swiper-slide"><img src="images/chef.png" alt="bar"></div>
+          <div class="swiper-slide"><img src="images/architect.png" alt="bar"></div>
+          <div class="swiper-slide"><img src="images/restaurant.png" alt="bar"></div>
+          <div class="swiper-slide"><img src="images/lawyer.png" alt="bar"></div>
+          <div class="swiper-slide"><img src="images/gym.png" alt="bar"></div>
+          <div class="swiper-slide"><img src="images/makeup-artist.png" alt="bar"></div>
+          <div class="swiper-slide"><img src="images/doctor.png" alt="bar"></div>
+          <div class="swiper-slide"><img src="images/wedding-1.png" alt="bar"></div>
+        </div>
+      </div>
+    </div>
+</section>
+
+    <!-- HOW IT WORKS -->
+
+<section class="process-container">
+    <div class="container text-center">
+
+        <div class="process-header-box">
+            <h2 class="process-main-title">How it Works</h2>
+            <p class="process-tagline">Experience the future of networking in four simple steps.</p>
+        </div>
+
+        <div class="row justify-content-center g-4 mt-2">
+
+            <!-- Step 1 -->
+            <div class="col-lg-3 col-md-6 module-col">
+                <div class="step-module">
+                    <div class="module-digit">01</div>
+                    <h5 class="module-title">Design Profile</h5>
+                    <p class="module-text">Personalize your digital space with contact details, social links, and rich media.</p>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="col-lg-3 col-md-6 module-col">
+                <div class="step-module">
+                    <div class="module-digit">02</div>
+                    <h5 class="module-title">Instant Activation</h5>
+                    <p class="module-text">Receive your physical Tapion card and link it to your profile in seconds.</p>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="col-lg-3 col-md-6 module-col">
+                <div class="step-module">
+                    <div class="module-digit">03</div>
+                    <h5 class="module-title">Tap to Connect</h5>
+                    <p class="module-text">Simply tap your card on any modern smartphone to beam your profile instantly.</p>
+                </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="col-lg-3 col-md-6 module-col">
+                <div class="step-module">
+                    <div class="module-digit">04</div>
+                    <h5 class="module-title">Track Growth</h5>
+                    <p class="module-text">Monitor your analytics and manage your new connections through your dashboard.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="btn-box">
+            <a href="democards.html">
+            <button class="action-trigger-btn">Book a Demo</button>
+            </a>
+        </div>
+    </div>
+</section>
+
+
+
+
+<!-- FEATURES SECTION -->
+<section id="Features" class="features-section py-5 container">
+    <h2 class="section-title">Features of Tapion</h2>
+    <p class="section-subtitle">Everything you need to network smarter, not harder.</p>
+
+    <div class="feature-auto-slider mt-5">
+        <div class="feature-track">
+
+            <div class="feature-box">
+                <div class="icon-box"><i class="bi bi-whatsapp"></i></div>
+                <h5>WhatsApp Enabled</h5>
+                <p>Enable or disable WhatsApp Chat in your digital business card.</p>
+            </div>
+
+            <div class="feature-box">
+                <div class="icon-box"><i class="bi bi-image"></i></div>
+                <h5>Photo Gallery</h5>
+                <p>Upload product photos or any business-related images.</p>
+            </div>
+
+            <div class="feature-box">
+                <div class="icon-box"><i class="bi bi-box-seam"></i></div>
+                <h5>Services Section</h5>
+                <p>List all your services with images and descriptions.</p>
+            </div>
+
+            <div class="feature-box">
+                <div class="icon-box"><i class="bi bi-credit-card"></i></div>
+                <h5>Payment Details</h5>
+                <p>Add multiple payment methods instantly.</p>
+            </div>
+
+            <div class="feature-box">
+                <div class="icon-box"><i class="bi bi-chat-quote"></i></div>
+                <h5>Testimonials</h5>
+                <p>Showcase customer feedback and build trust.</p>
+            </div>
+
+            <div class="feature-box">
+                <div class="icon-box"><i class="bi bi-calendar3"></i></div>
+                <h5>Business Hours</h5>
+                <p>Display your opening and closing hours.</p>
+            </div>
+
+            <div class="feature-box">
+                <div class="icon-box"><i class="bi bi-envelope"></i></div>
+                <h5>Enquiry Form</h5>
+                <p>Customers can contact you directly.</p>
+            </div>
+
+            <!-- Duplicate for Infinite Loop -->
+            <div class="feature-box">
+                <div class="icon-box"><i class="bi bi-whatsapp"></i></div>
+                <h5>WhatsApp Enabled</h5>
+                <p>Enable or disable WhatsApp Chat in your digital business card.</p>
+            </div>
+
+            <div class="feature-box">
+                <div class="icon-box"><i class="bi bi-image"></i></div>
+                <h5>Photo Gallery</h5>
+                <p>Upload product photos or any business-related images.</p>
+            </div>
+
+            <div class="feature-box">
+                <div class="icon-box"><i class="bi bi-box-seam"></i></div>
+                <h5>Services Section</h5>
+                <p>List all your services with images and descriptions.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+          
+</section>
+
+<!-- PRICING SECTION -->
+<section id="Pricing" class="container text-center mt-5 pt-5">
+    <h2 class="section-title">Affordable Pricing Plans</h2>
+    <p class="section-subtitle">Choose a plan that fits your business needs and start creating your digital presence today.</p>
+
+    <div class="row justify-content-center mt-5">
+
+        <!-- Plan 1 -->
+        <div class="col-md-4 col-11">
+            <div class="price-card">
+                <h4 class="plan-title">Digital Business Card</h4>
+                <h2 class="price">₹149 <span>/Month</span></h2>
+                <p class="billing-note">Billed monthly</p>
+
+                <ul class="feature-list">
+                    <li class="correct">10 vCards</li>
+                    <li class="correct">50 Services</li>
+                    <li class="correct">50 Products</li>
+                    <li class="correct">50 Links</li>
+                    <li class="correct">3 Payment Listed</li>
+                    <li class="correct">10 Galleries</li>
+                    <li class="correct">10 Testimonials</li>
+                    <li class="correct">Business Hours</li>
+                    <li class="correct">Appointments</li>
+                    <li class="correct">100 Enquiries</li>
+                    <li class="correct">50MB storage limit</li>
+                    <li class="correct">Password Protected</li>
+                </ul>
+
+                <h6 class="add-title">Additional Features</h6>
+                <ul class="feature-list">
+                    <li class=" correct">Advanced Settings</li>
+                    <li class=" correct">Progressive Web App (PWA)</li>
+                    <li class=" correct">Personalized Link</li>
+                    <li class=" correct">Free Support</li>
+                    <li class=" correct">Order NFC Card</li>
+                    <li class="wrong">Hide Branding</li>
+                    <li class=" wrong">Free Setup</li>
+                    <li class=" wrong">Custom Domain</li>
+                </ul>
+
+                <a href="#" class="price-btn">Get Started</a>
+            </div>
+        </div>
+         <div class="col-md-4 col-11">
+            <div class="price-card popular-card">
+                <div class="popular-badge">Most Popular</div>
+
+                <h4 class="plan-title">Both Plan</h4>
+                <h2 class="price">₹599 <span>/Month</span></h2>
+                <p class="billing-note">Billed monthly</p>
+
+                <ul class="feature-list">
+                    <li class="correct">10 vCards</li>
+                    <li class="correct">50 Services</li>
+                    <li class="correct">50 Products</li>
+                    <li class="correct">50 Links</li>
+                    <li class="correct">10 Payment Listed</li>
+                    <li class="correct">20 Galleries</li>
+                    <li class="correct">20 Testimonials</li>
+                    <li class="correct">Business Hours</li>
+                    <li class="correct">Appointments</li>
+                    <li class="correct">contact form</li>
+                    <li class="correct">500 Enquiries</li>
+                    <!-- <li class="correct">50MB storage limit</li> -->
+                    <li class="correct">Password Protected</li>
+                </ul>
+
+                <h6 class="add-title">Store Features</h6>
+                <ul class="feature-list">
+                    <li class="correct">10 Stores</li>
+                    <li class="correct">50 Categories</li>
+                    <li class="correct">100 Products</li>
+                </ul>
+
+                <h6 class="add-title">Additional Features</h6>
+                <ul class="feature-list">
+                    <li class="correct">100MB storage limit</li>
+                    <li class="correct">Advanced Settings</li>
+                    <li class="correct">Progressive Web App (PWA)</li>
+                    <li class="correct">Personalized Link</li>
+                    <li class="correct">Hide Branding</li>
+                    <li class="correct">Free Support</li>
+                    <li class="correct">Free setup</li>
+                    <li class="correct">Custom Domain</li>
+                    <li class="correct">Order NFC Card</li>
+                </ul>
+
+                <a href="#" class="price-btn">Get Started</a>
+            </div>
+        </div>
+
+        <!-- Plan 2 -->
+        <div class="col-md-4 col-11">
+            <div class="price-card">
+                <h4 class="plan-title">Online Store</h4>
+                <h2 class="price">₹149 <span>/Month</span></h2>
+                <p class="billing-note">Billed monthly</p>
+
+                <ul class="feature-list">
+                    <li class="correct">1 Store</li>
+                    <li class="correct">20 Categories</li>
+                    <li class="correct">20 Products</li>
+                </ul>
+
+                <h6 class="add-title">Additional Features</h6>
+                <ul class="feature-list">
+                    <li class="correct">Order NFC Card</li>
+                    <li class="correct">50MB Storage limit</li>
+                    <li class="correct">Advanced Settings</li>
+                    <li class="correct">Progressive Web App (PWA)</li>
+                    <li class="correct">Personalized Link</li>
+                    <li class="correct">Free Support</li>
+                    <li class="wrong">Hide Branding</li>
+                    <li class="wrong">Free Setup</li>
+                    <li class="wrong">Custom Domain</li>
+                </ul>
+
+                <a href="#" class="price-btn">Get Started<style=""></a>
+            </div>
+        </div>
+
+        <!-- Plan 3 (Most Popular) -->
+        
+    </div>
+</section>
+
+
+<section class="container mt-5 pt-5">
+    <div class="row justify-content-center">
+
+        <!-- Card 1 -->
+        <div class="col-md-4 col-11 mb-4">
+            <div class="service-card">
+                <h3 class="title">NFC Card</h3>
+                <h2 class="price">₹699<span>/ Only</span></h2>
+                <p class="description">
+                    Pay once — get your personalized NFC Digital Business Card, ready to tap and share anywhere.
+                </p>
+                <a href="#" class="service-btn">Contact Us</a>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-4 col-11 mb-4">
+            <div class="service-card">
+                <h3 class="title">Setup Digital Business Card</h3>
+                <h2 class="price">₹199<span>/ Only</span></h2>
+                <p class="description">
+                    One-time setup to make your card pixel-perfect — we resize, optimize, and upload your images for you.
+                </p>
+                <a href="#" class="service-btn">Contact Us</a>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-4 col-11 mb-4">
+            <div class="service-card">
+                <h3 class="title">Setup Online Store</h3>
+                <h2 class="price">₹299<span>/ Only</span></h2>
+                <p class="description">
+                    One-time setup to make your online store perfect — we organize, optimize, and configure everything for you.
+                </p>
+                <a href="#" class="service-btn">Contact Us</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer class="footer-section text-black">
+    <div class="container py-5">
+
+        <div class="row gy-4">
+
+            <!-- Logo + Text -->
+            <div class="col-lg-4 col-md-6">
+                 <img src="images/tapion-png.png" alt="logo" class="logo" style="width:170px;height:auto;">
+                <p>
+                    The smarter way to share and connect. Modern digital business cards for professionals. 
+                    Each Tapion card contains essential contact details (phone, email, website, address).
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-6">
+                <h5 class="fw-bold mb-3">QUICK LINKS</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="#">Login</a></li>
+                    <li><a href="#">Register</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <!-- Legals -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="fw-bold mb-3">LEGALS</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="terms.html">Terms and Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Refund Policy</a></li>
+                </ul>
+            </div>
+
+            <!-- Support -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="fw-bold mb-3">SUPPORT</h5>
+
+                <p><i class="fa-solid fa-email me-2"></i>Email: tapion@gmail.com</p>
+                <p><i class="fa-solid fa-phone me-2"></i>Phone no:9994354602</p>
+
+                <div class="social-icons mt-3">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-4">
+
+        <div class="text-center d-flex justify-content-between align-items-center">
+            <p class="mb-0">© 2026 Tapion . All rights reserved.</p>
+
+          <div class="d-flex align-items-center">
+    <span class="me-2" style="font-size: 14px;">Powered by</span>
+
+    <a href="https://aspirentech.com/" target="_blank" style="display:inline-block;">
+        <img src="images/aspiren-logo.png" alt="Aspiren Logo" style="height: 40px; width: auto;">
+    </a>
+</div>
+
+
+        </div>
+
+    </div>
+</footer>
+<!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    var swiper = new Swiper('.swiper-container', {
+      effect: 'coverflow',
+      grabCursor: true,
+      centeredSlides: true,
+      slidesPerView: 'auto',
+      loop: true,
+      speed: 2500,
+      autoplay: {
+        delay: 0,
+        disableOnInteraction: false,
+      },
+      coverflowEffect: {
+        rotate: 0,
+        stretch: 0,
+        depth: 100,
+        modifier: 1,
+        slideShadows: true,
+      },
+    });
+  </script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
